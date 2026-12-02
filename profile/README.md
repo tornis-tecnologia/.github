@@ -8,7 +8,8 @@ installation, configuration and support.
 ### ⭐ VeloxSearch
 
 **[VeloxSearch](https://github.com/tornis-tecnologia/veloxsearch-oss)** is our
-open-source project: a self-hosted alternative to Amazon OpenSearch Service, on
+open-source project: a self-hosted alternative to Amazon OpenSearch Service and
+Elastic Cloud Enterprise, on
 any Kubernetes cluster. Create, upgrade, back up and collect logs from a
 browser. AGPL-3.0.
 
